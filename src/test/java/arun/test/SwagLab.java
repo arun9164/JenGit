@@ -7,7 +7,7 @@ import org.testng.annotations.Test;
 public class SwagLab extends Base {
 
     @Test(groups = {"Sanity", "Regression"})
-    public void swagLabMethod() {
+    public void swagLabMethodTest() {
         driver.get("https://www.saucedemo.com/");
         driver.findElement(By.id("user-name")).sendKeys("standard_user");
         driver.findElement(By.id("password")).sendKeys("secret_sauce");

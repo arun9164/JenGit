@@ -13,7 +13,7 @@ public class OrangeTest extends Base {
 
     WebDriverWait wait;
 @Test(groups = {"Sanity"})
-    public void orangeMethod() throws InterruptedException {
+    public void orangeMethodTest() throws InterruptedException {
     driver.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
     wait =new WebDriverWait(driver, Duration.ofSeconds(15));
         wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//input[@placeholder='Username']")));
