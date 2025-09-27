@@ -4,7 +4,7 @@ import arun.components.Base;
 import org.openqa.selenium.By;
 import org.testng.annotations.Test;
 
-public class SwagLab extends Base {
+public class SwagLabTest extends Base {
 
     @Test(groups = {"Sanity", "Regression"})
     public void swagLabMethodTest() {

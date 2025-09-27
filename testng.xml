@@ -10,7 +10,7 @@
         <classes>
             <class name="arun.test.FacebookTest"/>
             <class name="arun.test.OrangeTest"/>
-            <class name="arun.test.SwagLab"/>
+            <class name="arun.test.SwagLabTest"/>
 
             <!-- Add more classes here -->
         </classes>
